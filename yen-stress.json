@@ -4,13 +4,13 @@
   "label": "GELB",
   "level": 1,
   "direction": "yen_weaker",
-  "usd_jpy": 159.54,
-  "date": "2026-11-27",
-  "change_5d_pct": 0.57,
-  "change_20d_pct": 1.46,
+  "usd_jpy": 159.64,
+  "date": "2026-11-30",
+  "change_5d_pct": 0.36,
+  "change_20d_pct": 1.1,
   "position_level": 1,
   "speed_level": 0,
-  "updated_at": "2026-11-28T00:06:13.676013+00:00",
+  "updated_at": "2026-12-01T07:01:01.375132+00:00",
   "source": "ECB euro foreign exchange reference rates (JPY/EUR divided by USD/EUR)",
   "thresholds": {
     "position": {
