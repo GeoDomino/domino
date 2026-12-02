@@ -8,9 +8,9 @@
   "stress_score": 100.0,
   "state": "fast",
   "direction": "cw",
-  "days_in_state": 19,
-  "source_date": "2026-12-01",
-  "updated_at": "2026-12-01T03:38:04.883967+00:00",
+  "days_in_state": 20,
+  "source_date": "2026-12-02",
+  "updated_at": "2026-12-02T04:07:19.379373+00:00",
   "rules": {
     "still": "<90th percentile",
     "slow": "90th–<97.5th percentile",
