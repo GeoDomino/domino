@@ -3,50 +3,50 @@
   "status": "orange",
   "label": "ORANGE",
   "level": 2,
-  "score": 2.1,
+  "score": 1.6,
   "status_since": "2026-11-25",
-  "days_in_status": 8,
-  "source_date": "2026-11-20",
-  "updated_at": "2026-12-02T10:58:01.757417+00:00",
+  "days_in_status": 9,
+  "source_date": "2026-11-27",
+  "updated_at": "2026-12-03T15:07:06.367142+00:00",
   "components": {
     "spr": {
       "level": 3,
-      "value_million_bbl": 273.465,
-      "source_date": "2026-11-20"
+      "value_million_bbl": 270.458,
+      "source_date": "2026-11-27"
     },
     "spr_trend": {
       "level": 2,
-      "weekly_change_million_bbl": -2.896,
-      "source_date": "2026-11-20"
+      "weekly_change_million_bbl": -3.007,
+      "source_date": "2026-11-27"
     },
     "commercial_crude": {
       "level": 1,
-      "value_million_bbl": 418.906,
-      "percentile": 23.1,
-      "source_date": "2026-11-20"
+      "value_million_bbl": 422.194,
+      "percentile": 35.0,
+      "source_date": "2026-11-27"
     },
     "distillate_stocks": {
       "level": 2,
-      "value_million_bbl": 105.616,
-      "percentile": 11.5,
-      "weekly_change_million_bbl": 0.715,
-      "source_date": "2026-11-20"
+      "value_million_bbl": 106.809,
+      "percentile": 17.7,
+      "weekly_change_million_bbl": 1.193,
+      "source_date": "2026-11-27"
     },
     "days_supply": {
-      "level": 2,
-      "value_days": 27.2,
-      "percentile": 11.5,
-      "source_date": "2026-11-20"
+      "level": 1,
+      "value_days": 28.0,
+      "percentile": 21.2,
+      "source_date": "2026-11-27"
     },
     "draw_speed": {
       "level": 0,
       "draw_percentile": 0.0,
-      "weekly_change_million_bbl": 0.715,
-      "source_date": "2026-11-20"
+      "weekly_change_million_bbl": 1.193,
+      "source_date": "2026-11-27"
     },
     "diesel_stress": {
-      "level": 2,
-      "score": 1.5,
+      "level": 1,
+      "score": 1.15,
       "formula": "40% stock percentile + 35% days-of-supply percentile + 25% draw-speed percentile"
     }
   },
