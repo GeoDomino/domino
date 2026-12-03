@@ -2,12 +2,12 @@
   "version": "1.0",
   "market": "Deutschland",
   "product": "DK",
-  "value": 2.09,
+  "value": 2.08,
   "unit": "EUR/l",
   "status": "yellow",
   "label": "GELB",
-  "trend_pct_last_observation": 0.0,
-  "updated_at": "2026-12-02T03:15:39.580336+00:00",
+  "trend_pct_last_observation": -0.48,
+  "updated_at": "2026-12-03T07:57:54.984608+00:00",
   "source": "ADAC bundesweiter Wochenmittelwert",
   "source_url": "https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/deutschland/tanken-laden/",
   "thresholds": {
@@ -17,10 +17,6 @@
     "red_from": 2.5
   },
   "history": [
-    {
-      "date": "2026-09-03",
-      "value": 2.23
-    },
     {
       "date": "2026-09-04",
       "value": 2.23
@@ -376,6 +372,10 @@
     {
       "date": "2026-12-02",
       "value": 2.09
+    },
+    {
+      "date": "2026-12-03",
+      "value": 2.08
     }
   ]
 }
