@@ -4,16 +4,16 @@
   "status": "orange",
   "label": "ORANGE",
   "level": 2,
-  "value": 81.64,
+  "value": 80.88,
   "unit": "EUR/MWh",
-  "source_date": "2026-12-03",
-  "updated_at": "2026-12-03T18:16:19.814323+00:00",
-  "change_5d_pct": -6.49,
-  "change_20d_pct": -7.31,
+  "source_date": "2026-12-04",
+  "updated_at": "2026-12-04T23:18:58.984490+00:00",
+  "change_5d_pct": -2.78,
+  "change_20d_pct": -10.81,
   "price_level": 2,
   "speed_level": 0,
   "status_since": "2026-11-02",
-  "days_in_status": 32,
+  "days_in_status": 33,
   "source": "Yahoo Finance Dutch TTF Natural Gas Calendar (TTF=F), delayed quote",
   "thresholds": {
     "green_below": 45,
@@ -32,10 +32,6 @@
     "agsi": "Underground gas storage is diagnostic context; not scored yet."
   },
   "history": [
-    {
-      "date": "2026-09-03",
-      "value": 71.81
-    },
     {
       "date": "2026-09-04",
       "value": 71.952
@@ -286,7 +282,11 @@
     },
     {
       "date": "2026-12-03",
-      "value": 81.64
+      "value": 81.45
+    },
+    {
+      "date": "2026-12-04",
+      "value": 80.88
     }
   ]
 }
