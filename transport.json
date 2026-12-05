@@ -3,9 +3,9 @@
   "status": "orange",
   "label": "ORANGE",
   "summary": "stark gestört",
-  "score": 1.55,
+  "score": 1.7,
   "days_in_status": 1,
-  "updated_at": "2026-12-05T13:22:18.694330+00:00",
+  "updated_at": "2026-12-05T21:24:01.238117+00:00",
   "source_date": "2026-11-29",
   "components": {
     "hormuz": {
@@ -74,10 +74,10 @@
       "label": "Kap der Guten Hoffnung"
     },
     "ais_dark": {
-      "status": "orange",
-      "count": 37.0,
-      "baseline": 24.7,
-      "ratio": 1.498,
+      "status": "red",
+      "count": 49.0,
+      "baseline": 25.0,
+      "ratio": 1.96,
       "label": "Dark-Shipping-Radar"
     }
   },
