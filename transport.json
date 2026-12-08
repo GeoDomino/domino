@@ -5,14 +5,14 @@
   "summary": "stark gestört",
   "score": 1.47,
   "days_in_status": 1,
-  "updated_at": "2026-12-08T08:35:57.788540+00:00",
-  "source_date": "2026-11-29",
+  "updated_at": "2026-12-08T20:52:26.927480+00:00",
+  "source_date": "2026-12-06",
   "components": {
     "hormuz": {
       "status": "red",
-      "count": 3.0,
+      "count": 2.0,
       "baseline": 85.0,
-      "ratio": 0.035,
+      "ratio": 0.024,
       "label": "Straße von Hormus"
     },
     "bab_el_mandeb": {
@@ -25,16 +25,16 @@
       "assumption": "70_percent_dark_when_no_normal_saudi_AIS_flow",
       "tanker": {
         "status": "yellow",
-        "count": 3.0,
+        "count": 7.0,
         "ratio": 0.7,
         "display": "≈ 5.7 Mio. b/d · 70 % geschätzt (Dark)"
       },
       "goods": {
         "status": "green",
-        "count": 23.0,
-        "baseline": 26.5,
-        "ratio": 0.868,
-        "display": "23 Schiffe · 87 % vom Normalwert"
+        "count": 26.0,
+        "baseline": 27.0,
+        "ratio": 0.963,
+        "display": "26 Schiffe · 96 % vom Normalwert"
       },
       "security_news": {
         "status": "green",
@@ -43,18 +43,18 @@
         "rule": "0=green, 1=orange, >=2=red",
         "events": []
       },
-      "total_count": 23.0,
-      "total_baseline": 26.5
+      "total_count": 26.0,
+      "total_baseline": 27.0
     },
     "suez": {
       "status": "green",
-      "count": 41.0,
-      "baseline": 42.5,
+      "count": 49.0,
+      "baseline": 43.0,
       "ratio": null,
       "label": "Suez / SUMED",
       "traffic": {
         "status": "green",
-        "count": 41.0,
+        "count": 49.0,
         "rule": "<=80 green, 81-99 yellow, >=100 orange; no red from count alone"
       },
       "waiting": {
@@ -68,14 +68,14 @@
     },
     "cape": {
       "status": "green",
-      "count": 66.0,
-      "baseline": 83.0,
-      "ratio": 0.795,
+      "count": 55.0,
+      "baseline": 82.0,
+      "ratio": 0.671,
       "label": "Kap der Guten Hoffnung"
     },
     "ais_dark": {
       "status": "unknown",
-      "count": 61.0,
+      "count": 69.0,
       "baseline": null,
       "ratio": null,
       "label": "Dark-Shipping-Radar"
