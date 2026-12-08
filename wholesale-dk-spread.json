@@ -1,16 +1,16 @@
 {
   "name": "Ost-West Spread",
   "method": "Singapore SGB minus ICE LGO converted at 7.45 bbl/t",
-  "value_usd_bbl": 17.913,
-  "baseline_median": -19.453,
-  "deviation_percentile": 100.0,
+  "value_usd_bbl": -26.718,
+  "baseline_median": -18.614,
+  "deviation_percentile": 83.3,
   "speed_percentile": 100.0,
   "stress_score": 100.0,
   "state": "fast",
-  "direction": "cw",
-  "days_in_state": 24,
-  "source_date": "2026-12-07",
-  "updated_at": "2026-12-07T11:09:39.757313+00:00",
+  "direction": "ccw",
+  "days_in_state": 25,
+  "source_date": "2026-12-08",
+  "updated_at": "2026-12-08T02:49:42.308647+00:00",
   "rules": {
     "still": "<90th percentile",
     "slow": "90th–<97.5th percentile",
@@ -109,6 +109,58 @@
     {
       "date": "2026-10-26",
       "spread": -27.423
+    },
+    {
+      "date": "2026-10-27",
+      "spread": -25.092
+    },
+    {
+      "date": "2026-11-02",
+      "spread": -27.899
+    },
+    {
+      "date": "2026-11-03",
+      "spread": -27.161
+    },
+    {
+      "date": "2026-11-05",
+      "spread": -17.376
+    },
+    {
+      "date": "2026-11-06",
+      "spread": -23.106
+    },
+    {
+      "date": "2026-11-09",
+      "spread": -22.931
+    },
+    {
+      "date": "2026-11-10",
+      "spread": -17.683
+    },
+    {
+      "date": "2026-11-12",
+      "spread": -13.828
+    },
+    {
+      "date": "2026-11-13",
+      "spread": -16.187
+    },
+    {
+      "date": "2026-11-16",
+      "spread": -18.947
+    },
+    {
+      "date": "2026-11-18",
+      "spread": -8.817
+    },
+    {
+      "date": "2026-11-19",
+      "spread": -6.337
+    },
+    {
+      "date": "2026-11-20",
+      "spread": -7.118
     }
   ]
 }
