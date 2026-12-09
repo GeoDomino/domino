@@ -5,7 +5,7 @@
   "summary": "stark gestört",
   "score": 1.47,
   "days_in_status": 1,
-  "updated_at": "2026-12-08T20:52:26.927480+00:00",
+  "updated_at": "2026-12-09T05:17:34.742485+00:00",
   "source_date": "2026-12-06",
   "components": {
     "hormuz": {
@@ -75,7 +75,7 @@
     },
     "ais_dark": {
       "status": "unknown",
-      "count": 69.0,
+      "count": 77.0,
       "baseline": null,
       "ratio": null,
       "label": "Dark-Shipping-Radar"
