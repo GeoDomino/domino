@@ -10,9 +10,9 @@
       "sensor": 1,
       "status": "green",
       "points": 0,
-      "value": 1.46,
-      "production": 105.14,
-      "consumption": 103.67,
+      "value": 1.21,
+      "production": 105.01,
+      "consumption": 103.8,
       "unit": "mb/d",
       "label": "Sensor 1 Ölversorgung · Angebot/Nachfrage-Balance",
       "period": "2026 Q4",
@@ -81,7 +81,7 @@
       "detail_file": "us-oil-physical.json"
     }
   },
-  "sensor1_updated": "2026-12-08T16:53:31.943368+00:00",
+  "sensor1_updated": "2026-12-09T19:07:06.760831+00:00",
   "sensor1_source_date": "2026-Q4",
   "sensor1_note": "Misst, ob die weltweite Ölproduktion den weltweiten Verbrauch deckt oder ob ein Defizit bzw. Überschuss in Mio. Barrel pro Tag entsteht.",
   "sensor2_updated": "2026-12-08T17:03:20.218242+00:00",
