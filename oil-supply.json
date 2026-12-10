@@ -81,7 +81,7 @@
       "detail_file": "us-oil-physical.json"
     }
   },
-  "sensor1_updated": "2026-12-09T19:07:06.760831+00:00",
+  "sensor1_updated": "2026-12-10T21:00:05.081455+00:00",
   "sensor1_source_date": "2026-Q4",
   "sensor1_note": "Misst, ob die weltweite Ölproduktion den weltweiten Verbrauch deckt oder ob ein Defizit bzw. Überschuss in Mio. Barrel pro Tag entsteht.",
   "sensor2_updated": "2026-12-09T19:18:25.165727+00:00",
