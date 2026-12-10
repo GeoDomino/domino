@@ -1,52 +1,52 @@
 {
   "version": "2.1",
-  "status": "orange",
-  "label": "ORANGE",
-  "level": 2,
-  "score": 1.6,
-  "status_since": "2026-11-25",
-  "days_in_status": 14,
-  "source_date": "2026-11-27",
-  "updated_at": "2026-12-08T23:37:13.304977+00:00",
+  "status": "yellow",
+  "label": "GELB",
+  "level": 1,
+  "score": 0.9,
+  "status_since": "2026-12-10",
+  "days_in_status": 1,
+  "source_date": "2026-12-04",
+  "updated_at": "2026-12-10T03:16:36.820084+00:00",
   "components": {
     "spr": {
       "level": 3,
-      "value_million_bbl": 270.458,
-      "source_date": "2026-11-27"
+      "value_million_bbl": 267.072,
+      "source_date": "2026-12-04"
     },
     "spr_trend": {
       "level": 2,
-      "weekly_change_million_bbl": -3.007,
-      "source_date": "2026-11-27"
+      "weekly_change_million_bbl": -3.386,
+      "source_date": "2026-12-04"
     },
     "commercial_crude": {
-      "level": 1,
-      "value_million_bbl": 422.194,
-      "percentile": 35.0,
-      "source_date": "2026-11-27"
+      "level": 0,
+      "value_million_bbl": 424.555,
+      "percentile": 43.8,
+      "source_date": "2026-12-04"
     },
     "distillate_stocks": {
-      "level": 2,
-      "value_million_bbl": 106.809,
-      "percentile": 17.7,
-      "weekly_change_million_bbl": 1.193,
-      "source_date": "2026-11-27"
+      "level": 0,
+      "value_million_bbl": 112.703,
+      "percentile": 39.6,
+      "weekly_change_million_bbl": 5.894,
+      "source_date": "2026-12-04"
     },
     "days_supply": {
-      "level": 1,
-      "value_days": 28.0,
-      "percentile": 21.2,
-      "source_date": "2026-11-27"
+      "level": 0,
+      "value_days": 30.0,
+      "percentile": 53.1,
+      "source_date": "2026-12-04"
     },
     "draw_speed": {
       "level": 0,
       "draw_percentile": 0.0,
-      "weekly_change_million_bbl": 1.193,
-      "source_date": "2026-11-27"
+      "weekly_change_million_bbl": 5.894,
+      "source_date": "2026-12-04"
     },
     "diesel_stress": {
-      "level": 1,
-      "score": 1.15,
+      "level": 0,
+      "score": 0.0,
       "formula": "40% stock percentile + 35% days-of-supply percentile + 25% draw-speed percentile"
     }
   },
