@@ -3,60 +3,60 @@
   "status": "green",
   "label": "GRÜN",
   "level": 0,
-  "score": 0.15,
-  "source_date": "2026-11-27",
-  "updated_at": "2026-12-09T01:52:25.493746+00:00",
+  "score": 0.0,
+  "source_date": "2026-12-04",
+  "updated_at": "2026-12-10T06:16:25.767537+00:00",
   "components": {
     "canada_imports": {
       "label": "Kanada → USA Rohöl",
       "weight": 30,
       "level": 0,
-      "value": 4.123,
-      "deviation_pct": 5.23,
+      "value": 4.147,
+      "deviation_pct": 0.58,
       "unit": "mb/d",
       "comparison": "previous_week",
-      "previous_week": 3.918
+      "previous_week": 4.123
     },
     "commercial_crude_stocks": {
       "label": "Kommerzielle Rohöllager",
       "weight": 30,
       "level": 0,
-      "value": 422.194,
-      "deviation_pct": 0.78,
+      "value": 424.555,
+      "deviation_pct": 0.56,
       "unit": "Mio. bbl",
       "comparison": "previous_week",
-      "previous_week": 418.906
+      "previous_week": 422.194
     },
     "total_crude_imports": {
       "label": "Gesamte Rohölimporte",
       "weight": 15,
-      "level": 1,
-      "value": 5.704,
-      "deviation_pct": -8.74,
+      "level": 0,
+      "value": 6.444,
+      "deviation_pct": 12.97,
       "unit": "mb/d",
       "comparison": "previous_week",
-      "previous_week": 6.25
+      "previous_week": 5.704
     },
     "domestic_production": {
       "label": "US-Rohölförderung",
       "weight": 15,
       "level": 0,
-      "value": 14.088,
-      "deviation_pct": 1.98,
+      "value": 14.215,
+      "deviation_pct": 2.61,
       "unit": "mb/d",
       "comparison": "year_over_year",
-      "year_ago": 13.815,
-      "comparison_date": "2025-11-28"
+      "year_ago": 13.853,
+      "comparison_date": "2025-12-05"
     },
     "refinery_inputs": {
       "label": "Raffinerie-Rohöleinsatz",
       "weight": 10,
       "level": 0,
-      "value": 17.405,
-      "deviation_pct": 2.33,
+      "value": 17.442,
+      "deviation_pct": 1.53,
       "unit": "mb/d",
       "comparison": "4w_average",
-      "baseline_4w": 17.009
+      "baseline_4w": 17.179
     }
   },
   "sources": {
