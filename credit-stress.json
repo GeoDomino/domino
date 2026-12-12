@@ -5,14 +5,14 @@
   "level": 2,
   "score": 1.2,
   "status_since": "2026-12-11",
-  "days_in_status": 1,
-  "updated_at": "2026-12-11T07:11:48.535991+00:00",
+  "days_in_status": 2,
+  "updated_at": "2026-12-12T07:08:33.816355+00:00",
   "components": {
     "hy_spread": {
       "label": "ICE BofA Single-B HY OAS",
-      "value": 4.04,
+      "value": 4.17,
       "unit": "%",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "level": 2,
       "status": "orange",
       "weight": 60,
