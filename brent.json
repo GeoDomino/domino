@@ -1,9 +1,9 @@
 {
   "date": "2026-12-11",
-  "value": 82.17,
+  "value": 83.04,
   "source": "Yahoo Finance BZ=F",
-  "market_timestamp": "2026-12-11T15:04:02+00:00",
-  "age_days": 0,
+  "market_timestamp": "2026-12-11T21:59:33+00:00",
+  "age_days": 1,
   "stale": false,
-  "updated_at": "2026-12-11T15:14:41.104249+00:00"
+  "updated_at": "2026-12-12T09:40:42.979635+00:00"
 }
