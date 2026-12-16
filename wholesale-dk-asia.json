@@ -2,12 +2,12 @@
   "market": "Asien",
   "benchmark": "NYMEX Singapore Gasoil (Platts) Futures (delayed Yahoo quote)",
   "ticker": "SGB=F",
-  "value": 130.161,
+  "value": 123.911,
   "unit": "USD/bbl",
-  "source_date": "2026-12-07",
-  "updated_at": "2026-12-08T02:49:42.308647+00:00",
-  "status": "orange",
-  "level": 2,
+  "source_date": "2026-12-15",
+  "updated_at": "2026-12-16T07:18:35.675226+00:00",
+  "status": "yellow",
+  "level": 1,
   "days_in_status": 1,
   "source": "Yahoo Finance delayed futures quote",
   "thresholds": {
@@ -17,30 +17,6 @@
     "red_from": 150
   },
   "history": [
-    {
-      "date": "2025-12-08",
-      "value": 85.094
-    },
-    {
-      "date": "2025-12-09",
-      "value": 84.07
-    },
-    {
-      "date": "2025-12-10",
-      "value": 84.043
-    },
-    {
-      "date": "2025-12-11",
-      "value": 82.999
-    },
-    {
-      "date": "2025-12-12",
-      "value": 83.09
-    },
-    {
-      "date": "2025-12-15",
-      "value": 82.622
-    },
     {
       "date": "2025-12-16",
       "value": 81.879
@@ -1020,6 +996,30 @@
     {
       "date": "2026-12-07",
       "value": 130.161
+    },
+    {
+      "date": "2026-12-08",
+      "value": 130.489
+    },
+    {
+      "date": "2026-12-09",
+      "value": 130.336
+    },
+    {
+      "date": "2026-12-10",
+      "value": 128.789
+    },
+    {
+      "date": "2026-12-11",
+      "value": 125.754
+    },
+    {
+      "date": "2026-12-14",
+      "value": 124.065
+    },
+    {
+      "date": "2026-12-15",
+      "value": 123.911
     }
   ]
 }
