@@ -4,12 +4,12 @@
   "status": "orange",
   "label": "ORANGE",
   "level": 2,
-  "value": 71.34,
+  "value": 71.681,
   "unit": "EUR/MWh",
   "source_date": "2026-12-15",
-  "updated_at": "2026-12-15T12:45:59.625850+00:00",
-  "change_5d_pct": -10.2,
-  "change_20d_pct": -15.82,
+  "updated_at": "2026-12-16T07:42:54.215374+00:00",
+  "change_5d_pct": -9.77,
+  "change_20d_pct": -15.42,
   "price_level": 2,
   "speed_level": 0,
   "status_since": "2026-11-02",
@@ -32,10 +32,6 @@
     "agsi": "Underground gas storage is diagnostic context; not scored yet."
   },
   "history": [
-    {
-      "date": "2026-09-15",
-      "value": 80.06
-    },
     {
       "date": "2026-09-16",
       "value": 78.03
@@ -290,7 +286,7 @@
     },
     {
       "date": "2026-12-15",
-      "value": 71.34
+      "value": 71.681
     }
   ]
 }
