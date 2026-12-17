@@ -10,7 +10,7 @@
   "direction": "cw",
   "days_in_state": 33,
   "source_date": "2026-12-17",
-  "updated_at": "2026-12-17T00:47:02.748168+00:00",
+  "updated_at": "2026-12-17T08:10:58.340044+00:00",
   "rules": {
     "still": "<90th percentile",
     "slow": "90th–<97.5th percentile",
