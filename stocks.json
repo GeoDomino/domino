@@ -5,44 +5,44 @@
   "level": 1,
   "score": 0.9,
   "status_since": "2026-12-10",
-  "days_in_status": 13,
-  "source_date": "2026-12-11",
-  "updated_at": "2026-12-22T19:25:48.101186+00:00",
+  "days_in_status": 14,
+  "source_date": "2026-12-18",
+  "updated_at": "2026-12-23T19:06:08.231452+00:00",
   "components": {
     "spr": {
       "level": 3,
-      "value_million_bbl": 263.108,
-      "source_date": "2026-12-11"
+      "value_million_bbl": 259.447,
+      "source_date": "2026-12-18"
     },
     "spr_trend": {
       "level": 2,
-      "weekly_change_million_bbl": -3.964,
-      "source_date": "2026-12-11"
+      "weekly_change_million_bbl": -3.661,
+      "source_date": "2026-12-18"
     },
     "commercial_crude": {
       "level": 0,
-      "value_million_bbl": 422.481,
-      "percentile": 35.8,
-      "source_date": "2026-12-11"
+      "value_million_bbl": 423.309,
+      "percentile": 37.3,
+      "source_date": "2026-12-18"
     },
     "distillate_stocks": {
       "level": 0,
-      "value_million_bbl": 113.34,
-      "percentile": 41.2,
-      "weekly_change_million_bbl": 0.637,
-      "source_date": "2026-12-11"
+      "value_million_bbl": 115.001,
+      "percentile": 51.5,
+      "weekly_change_million_bbl": 1.661,
+      "source_date": "2026-12-18"
     },
     "days_supply": {
       "level": 0,
-      "value_days": 30.2,
-      "percentile": 55.0,
-      "source_date": "2026-12-11"
+      "value_days": 30.5,
+      "percentile": 57.3,
+      "source_date": "2026-12-18"
     },
     "draw_speed": {
       "level": 0,
       "draw_percentile": 0.0,
-      "weekly_change_million_bbl": 0.637,
-      "source_date": "2026-12-11"
+      "weekly_change_million_bbl": 1.661,
+      "source_date": "2026-12-18"
     },
     "diesel_stress": {
       "level": 0,
