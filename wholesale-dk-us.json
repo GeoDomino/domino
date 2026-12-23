@@ -1,12 +1,12 @@
 {
   "market": "Amerika",
   "benchmark": "U.S. Gulf Coast ULSD Spot",
-  "value": 2.968,
+  "value": 3.213,
   "unit": "USD/gal",
-  "source_date": "2026-12-15",
+  "source_date": "2026-12-22",
   "status": "yellow",
   "level": 1,
-  "days_in_status": 8,
+  "days_in_status": 15,
   "source": "U.S. EIA via FRED DDFUELUSGULF",
   "thresholds": {
     "green_below": 2.5,
