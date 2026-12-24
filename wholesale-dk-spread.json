@@ -10,7 +10,7 @@
   "direction": "ccw",
   "days_in_state": 5,
   "source_date": "2026-12-24",
-  "updated_at": "2026-12-24T08:28:11.884614+00:00",
+  "updated_at": "2026-12-24T16:12:02.735316+00:00",
   "rules": {
     "still": "<90th percentile",
     "slow": "90th–<97.5th percentile",
