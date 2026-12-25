@@ -8,9 +8,9 @@
   "stress_score": 76.3,
   "state": "still",
   "direction": "ccw",
-  "days_in_state": 5,
-  "source_date": "2026-12-24",
-  "updated_at": "2026-12-24T23:22:09.167216+00:00",
+  "days_in_state": 6,
+  "source_date": "2026-12-25",
+  "updated_at": "2026-12-25T08:44:17.769664+00:00",
   "rules": {
     "still": "<90th percentile",
     "slow": "90th–<97.5th percentile",
