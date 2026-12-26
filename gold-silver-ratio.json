@@ -58,11 +58,11 @@
   "trend_30d_pct": null,
   "dealer_quote": {
     "buyback_eur_per_oz": 38.05,
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "coin": "Silbermünze 1 Unze Känguru diverse Jahrgänge",
     "source_url": "https://www.proaurum.de/shop/preisliste-onlineshop/silber/",
     "source": "Pro Aurum Silberpreisliste, Verkaufen (Ankauf)",
-    "source_timestamp": "2026-12-25T20:45:40+01:00"
+    "source_timestamp": "2026-12-26T13:50:40+01:00"
   },
   "history_frequency": "monthly_plus_latest"
 }
