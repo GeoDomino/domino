@@ -3,10 +3,10 @@
   "status": "orange",
   "label": "ORANGE",
   "summary": "stark gestört",
-  "score": 1.47,
+  "score": 1.65,
   "days_in_status": 1,
-  "updated_at": "2026-12-29T12:30:29.644916+00:00",
-  "source_date": "2026-12-20",
+  "updated_at": "2026-12-29T20:28:56.696177+00:00",
+  "source_date": "2026-12-27",
   "components": {
     "hormuz": {
       "status": "red",
@@ -31,10 +31,10 @@
       },
       "goods": {
         "status": "green",
-        "count": 34.0,
-        "baseline": 28.0,
-        "ratio": 1.214,
-        "display": "34 Schiffe · 121 % vom Normalwert"
+        "count": 26.0,
+        "baseline": 27.5,
+        "ratio": 0.945,
+        "display": "26 Schiffe · 95 % vom Normalwert"
       },
       "security_news": {
         "status": "green",
@@ -43,18 +43,18 @@
         "rule": "0=green, 1=orange, >=2=red",
         "events": []
       },
-      "total_count": 34.0,
-      "total_baseline": 28.0
+      "total_count": 26.0,
+      "total_baseline": 27.5
     },
     "suez": {
       "status": "green",
-      "count": 52.0,
+      "count": 32.0,
       "baseline": 43.0,
       "ratio": null,
       "label": "Suez / SUMED",
       "traffic": {
         "status": "green",
-        "count": 52.0,
+        "count": 32.0,
         "rule": "<=80 green, 81-99 yellow, >=100 orange; no red from count alone"
       },
       "waiting": {
@@ -67,10 +67,10 @@
       "wait_time_hours": null
     },
     "cape": {
-      "status": "green",
-      "count": 61.0,
-      "baseline": 78.5,
-      "ratio": 0.777,
+      "status": "yellow",
+      "count": 86.0,
+      "baseline": 77.0,
+      "ratio": 1.117,
       "label": "Kap der Guten Hoffnung"
     },
     "ais_dark": {
