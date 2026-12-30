@@ -3,60 +3,60 @@
   "status": "green",
   "label": "GRÜN",
   "level": 0,
-  "score": 0.0,
-  "source_date": "2026-12-18",
-  "updated_at": "2026-12-29T22:14:21.412604+00:00",
+  "score": 0.15,
+  "source_date": "2026-12-25",
+  "updated_at": "2026-12-30T22:08:19.333525+00:00",
   "components": {
     "canada_imports": {
       "label": "Kanada → USA Rohöl",
       "weight": 30,
       "level": 0,
-      "value": 4.086,
-      "deviation_pct": 9.46,
+      "value": 4.12,
+      "deviation_pct": 0.83,
       "unit": "mb/d",
       "comparison": "previous_week",
-      "previous_week": 3.733
+      "previous_week": 4.086
     },
     "commercial_crude_stocks": {
       "label": "Kommerzielle Rohöllager",
       "weight": 30,
       "level": 0,
-      "value": 423.309,
-      "deviation_pct": 0.2,
+      "value": 428.269,
+      "deviation_pct": 1.17,
       "unit": "Mio. bbl",
       "comparison": "previous_week",
-      "previous_week": 422.481
+      "previous_week": 423.309
     },
     "total_crude_imports": {
       "label": "Gesamte Rohölimporte",
       "weight": 15,
-      "level": 0,
-      "value": 6.453,
-      "deviation_pct": 17.33,
+      "level": 1,
+      "value": 6.033,
+      "deviation_pct": -6.51,
       "unit": "mb/d",
       "comparison": "previous_week",
-      "previous_week": 5.5
+      "previous_week": 6.453
     },
     "domestic_production": {
       "label": "US-Rohölförderung",
       "weight": 15,
       "level": 0,
-      "value": 14.194,
-      "deviation_pct": 2.67,
+      "value": 14.156,
+      "deviation_pct": 2.38,
       "unit": "mb/d",
       "comparison": "year_over_year",
-      "year_ago": 13.825,
-      "comparison_date": "2025-12-19"
+      "year_ago": 13.827,
+      "comparison_date": "2025-12-26"
     },
     "refinery_inputs": {
       "label": "Raffinerie-Rohöleinsatz",
       "weight": 10,
       "level": 0,
-      "value": 17.483,
-      "deviation_pct": 0.82,
+      "value": 17.258,
+      "deviation_pct": -0.67,
       "unit": "mb/d",
       "comparison": "4w_average",
-      "baseline_4w": 17.341
+      "baseline_4w": 17.375
     }
   },
   "sources": {
