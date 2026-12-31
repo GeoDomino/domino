@@ -49,19 +49,50 @@
     return true;
   }
 
+  async function freshAuction(){
+    const since=new Date(Date.now()-365*86400000).toISOString().slice(0,10);
+    const url='https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=auction_date:gte:'+since+'&sort=-auction_date&page%5Bsize%5D=1000';
+    const response=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(12000)});
+    const rows=(await response.json()).data.filter(r=>['Note','Bond'].includes(r.security_type)&&+r.bid_to_cover_ratio>0&&+r.total_accepted>0&&+r.primary_dealer_accepted>=0&&+r.indirect_bidder_accepted>=0&&r.auction_date<=new Date().toISOString().slice(0,10))
+      .sort((a,b)=>b.auction_date.localeCompare(a.auction_date)||b.cusip.localeCompare(a.cusip));
+    const key=r=>[r.original_security_term||r.security_term,r.tips||r.inflation_index_security,r.floating_rate].join('/');
+    const values=r=>[+r.bid_to_cover_ratio,100*r.primary_dealer_accepted/r.total_accepted,100*r.indirect_bidder_accepted/r.total_accepted];
+    const colors=['green','yellow','orange','red'];
+    if(rows.length<3)throw Error('Missing auctions');
+    const recent_auctions=rows.slice(0,3).map(r=>{
+      const prev=rows.filter(v=>key(v)===key(r)&&v.auction_date<r.auction_date).slice(0,8).map(values);
+      if(!prev.length)throw Error('Missing history');
+      const [b,d,i]=values(r);
+      const [bm,dm,im]=[0,1,2].map(j=>{
+        const a=prev.map(v=>v[j]).sort((a,b)=>a-b),mid=a.length/2;
+        return (a[Math.floor(mid)]+a[Math.ceil(mid)-1])/2;
+      });
+      if(!bm||!dm||!im)throw Error('Invalid baseline');
+      const bc=[.97,.93,.88].filter(t=>b/bm<t).length;
+      const dc=[1.10,1.25,1.45].filter(t=>d/dm>t).length;
+      const ic=[.92,.82,.70].filter(t=>i/im<t).length;
+      const level=Math.max(bc,Math.round((bc+dc+ic)/3));
+      return {date:r.auction_date,security:key(r).split('/')[0],bid_to_cover:b,dealer_share_pct:d,indirect_share_pct:i,bid_to_cover_baseline:bm,dealer_baseline_pct:dm,indirect_baseline_pct:im,high_yield:r.high_yield,level,status:colors[level]};
+    });
+    const l=recent_auctions.map(v=>v.level),score=.6*l[0]+.25*l[1]+.15*l[2];
+    const level=score>=2.5||l.filter(v=>v===3).length>=2?3:score>=1.5||l.filter(v=>v>=2).length>=2?2:score>=.75?1:0;
+    return {status:colors[level],latest_auction:recent_auctions[0],recent_auctions,direct:true};
+  }
   async function load(){
     const light=document.getElementById('usFinLight'),days=document.getElementById('usFinDays'),price=document.getElementById('usFinPrice'),small=document.getElementById('usFinSmall'),err=document.getElementById('usFinError');
     const arrow=document.getElementById('fedInterventionArrow'),arrowDays=document.getElementById('fedInterventionDays'),debtLight=document.getElementById('usDebtLight'),debtStatus=document.getElementById('usDebtStatus');
     if(!light||!days||!arrow)return;
     try{
       const r=await fetch('./us-financing.json?ts='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);
-      const x=await r.json(),a=x.latest_auction||{},i=x.intervention||{},d=x.debt_service||{};
+      const x=await r.json();
+      if(!(Date.parse(x.latest_auction?.date)>Date.now()-15*86400000))try{Object.assign(x,await freshAuction())}catch{}
+      const a=x.latest_auction||{},i=x.intervention||{},d=x.debt_service||{};
       const age=(Date.now()-Date.parse(a.date+'T00:00:00Z'))/86400000;
       const stale=!(age>=0 && age<15 && Number(a.bid_to_cover)>0);
       const names={green:'Grün',yellow:'Gelb',orange:'Orange',red:'Rot'};
       light.style.background=stale?cmap.unknown:(cmap[x.status]||cmap.unknown);
       if(debtLight){debtLight.style.background=cmap[d.status]||cmap.unknown;debtStatus.textContent=d.ratio_pct!=null?n(d.ratio_pct,0)+'%':'?';debtLight.title=d.ratio_pct!=null?('Nettozins / Einnahmen '+n(d.ratio_pct,1)+' %'):'Zinslastdaten fehlen'}
-      days.textContent=stale?'?':String(x.days_in_status||1);
+      days.textContent=stale?'?':x.direct?'–':String(x.days_in_status||1);
       price.textContent=stale?'Daten veraltet':'Käufer · '+(names[x.status]||'?');
       small.textContent=a.date?('Letzte: '+a.security+' · '+a.date):'Wartet auf ersten Auktionslauf';
       arrow.className='fed-arrow '+(i.state==='fast'?'fast':i.state==='slow'?'slow':'stopped');
