@@ -28,7 +28,7 @@
         <div class="usfin-mini"><div class="usfin-mini-label">KÄUFER</div><div class="light" id="usFinLight"><span class="statusword" id="usFinDays">–</span></div></div>
         <div class="usfin-mini"><div class="usfin-mini-label">FED</div><div class="fed-intervention" title="Fed-Intervention"><div class="fed-arrow stopped" id="fedInterventionArrow">↻</div><div class="fed-days" id="fedInterventionDays">–</div></div></div>
       </div>
-      <div class="price" id="usFinPrice">1,37 Bio. $</div>
+      <div class="price" id="usFinPrice">Lädt …</div>
       <div class="small" id="usFinSmall">Treasury-Auktionen · lädt</div>
       <div class="error" id="usFinError"></div>
     </div>`;
@@ -56,10 +56,13 @@
     try{
       const r=await fetch('./us-financing.json?ts='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);
       const x=await r.json(),a=x.latest_auction||{},i=x.intervention||{},d=x.debt_service||{};
-      light.style.background=cmap[x.status]||cmap.unknown;
+      const age=(Date.now()-Date.parse(a.date+'T00:00:00Z'))/86400000;
+      const stale=!(age>=0 && age<15 && Number(a.bid_to_cover)>0);
+      const names={green:'Grün',yellow:'Gelb',orange:'Orange',red:'Rot'};
+      light.style.background=stale?cmap.unknown:(cmap[x.status]||cmap.unknown);
       if(debtLight){debtLight.style.background=cmap[d.status]||cmap.unknown;debtStatus.textContent=d.ratio_pct!=null?n(d.ratio_pct,0)+'%':'?';debtLight.title=d.ratio_pct!=null?('Nettozins / Einnahmen '+n(d.ratio_pct,1)+' %'):'Zinslastdaten fehlen'}
-      days.textContent=String(x.days_in_status||1);
-      price.textContent=(x.label||'?')+' · 1,37 Bio. $';
+      days.textContent=stale?'?':String(x.days_in_status||1);
+      price.textContent=stale?'Daten veraltet':'Käufer · '+(names[x.status]||'?');
       small.textContent=a.date?('Letzte: '+a.security+' · '+a.date):'Wartet auf ersten Auktionslauf';
       arrow.className='fed-arrow '+(i.state==='fast'?'fast':i.state==='slow'?'slow':'stopped');
       arrowDays.textContent=String(i.days_in_state||1)+' T';
@@ -69,10 +72,13 @@
       const ad=document.getElementById('usFinAuctionDetail');
       if(ad){
         const parts=[];
-        if(a.date)parts.push('<b style="color:var(--text)">'+a.security+' · '+a.date+' · '+String(a.status||'').toUpperCase()+'</b>');
+        if(stale)parts.push('Keine aktuellen Ergebnisse. Letzter Datenstand ohne Bewertung.');
+        if(a.date)parts.push('<b style="color:var(--text)">'+a.security+' · '+a.date+(stale?'':' · '+(names[a.status]||'?'))+'</b>');
         if(a.bid_to_cover!=null)parts.push('Bid-to-Cover '+n(a.bid_to_cover,2)+(a.bid_to_cover_baseline!=null?' (Vergleich '+n(a.bid_to_cover_baseline,2)+')':''));
         if(a.dealer_share_pct!=null)parts.push('Dealer '+n(a.dealer_share_pct,1)+' %'+(a.dealer_baseline_pct!=null?' (Vergleich '+n(a.dealer_baseline_pct,1)+' %)':''));
         if(a.indirect_share_pct!=null)parts.push('Indirect '+n(a.indirect_share_pct,1)+' %'+(a.indirect_baseline_pct!=null?' (Vergleich '+n(a.indirect_baseline_pct,1)+' %)':''));
+        if(a.high_yield!=null)parts.push('Rendite '+n(a.high_yield,3)+' %');
+        if(!stale)parts.push('Gesamtfarbe aus drei Auktionen:',...(x.recent_auctions||[]).slice(0,3).map(v=>v.date+' · '+v.security+' · '+(names[v.status]||'?')));
         ad.innerHTML=parts.join('<br>')||'Noch keine abgeschlossene relevante Auktion erfasst.';
       }
       const fd=document.getElementById('usFinFedDetail');
