@@ -2,13 +2,13 @@
   "market": "Europa",
   "benchmark": "ICE Low Sulphur Gasoil Futures (TradingView scanner, ICEEUR:ULS1!)",
   "ticker": "LGO=F",
-  "value": 943.0,
+  "value": 957.5,
   "unit": "USD/t",
-  "source_date": "2026-12-30",
-  "updated_at": "2026-12-30T09:04:53.750615+00:00",
+  "source_date": "2026-12-31",
+  "updated_at": "2026-12-31T09:03:03.870897+00:00",
   "status": "yellow",
   "level": 1,
-  "days_in_status": 43,
+  "days_in_status": 44,
   "source": "TradingView scanner · ICEEUR:ULS1! · ICE Low Sulphur Gasoil",
   "thresholds": {
     "green_below": 900,
@@ -184,6 +184,10 @@
     {
       "date": "2026-12-30",
       "value": 943.0
+    },
+    {
+      "date": "2026-12-31",
+      "value": 957.5
     }
   ]
 }
