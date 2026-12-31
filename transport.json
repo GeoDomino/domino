@@ -1,11 +1,11 @@
 {
   "version": "2.7",
-  "status": "red",
-  "label": "RED",
-  "summary": "kritisch",
-  "score": 1.88,
+  "status": "orange",
+  "label": "ORANGE",
+  "summary": "stark gestört",
+  "score": 1.65,
   "days_in_status": 1,
-  "updated_at": "2026-12-31T10:10:09.309457+00:00",
+  "updated_at": "2026-12-31T17:53:44.876432+00:00",
   "source_date": "2026-12-27",
   "components": {
     "hormuz": {
@@ -16,7 +16,7 @@
       "label": "Straße von Hormus"
     },
     "bab_el_mandeb": {
-      "status": "orange",
+      "status": "yellow",
       "label": "Bab el-Mandeb",
       "energy_basis": "oil_flow_plus_security_news",
       "oil_flow_mbd": 5.67,
@@ -37,18 +37,11 @@
         "display": "26 Schiffe · 95 % vom Normalwert"
       },
       "security_news": {
-        "status": "orange",
-        "event_count_72h": 1,
+        "status": "green",
+        "event_count_72h": 0,
         "window_hours": 72,
         "rule": "0=green, 1=orange, >=2=red",
-        "events": [
-          {
-            "title": "Houthis attack tanker after Saudis target shipping in port bombardment - TradeWinds News",
-            "source": "TradeWinds News",
-            "published_at": "2026-12-30T07:08:52+00:00",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdlJwNXBxNUk1dGp2NWk1dG11SDJpTVpvUzNjdU9MX2Y0dlh6VHNCc0tLQWhTOUZ5U1otMVdSeU16T08tRGRZWHcxbEExa0NvQ1BBbnJFblZuQzU5bjJPb2t0RThRaU91RUY0OVF5Q1YxUzZnNlljTjZHREo3ZUxVNFZFdmo5QkhUSVZTM2ZhSzlwMkNIVlhjZ2JVWjNWWGhBeEpfZ0xoOEE0QTZWU1FQczJhYWVaYUFuMElPVDVn?oc=5"
-          }
-        ]
+        "events": []
       },
       "total_count": 26.0,
       "total_baseline": 27.5
