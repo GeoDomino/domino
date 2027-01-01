@@ -29,19 +29,19 @@
       "value": 0.01,
       "unit": "mb/d",
       "label": "Sensor 2 Ölversorgung · OPEC Reservekapazität",
-      "period": "2026 Q4",
-      "date": "2026-Q4",
+      "period": "2027 Q1",
+      "date": "2027-Q1",
       "monthly_values": [
         {
-          "month": "2026-10",
+          "month": "2027-01",
           "value": 0.01
         },
         {
-          "month": "2026-11",
-          "value": 0.02
+          "month": "2027-02",
+          "value": 0.01
         },
         {
-          "month": "2026-12",
+          "month": "2027-03",
           "value": 0.01
         }
       ],
@@ -84,8 +84,8 @@
   "sensor1_updated": "2027-01-01T13:47:51.073695+00:00",
   "sensor1_source_date": "2027-Q1",
   "sensor1_note": "Misst, ob die weltweite Ölproduktion den weltweiten Verbrauch deckt oder ob ein Defizit bzw. Überschuss in Mio. Barrel pro Tag entsteht.",
-  "sensor2_updated": "2026-12-31T13:24:34.515440+00:00",
-  "sensor2_source_date": "2026-Q4",
+  "sensor2_updated": "2027-01-01T13:53:44.803029+00:00",
+  "sensor2_source_date": "2027-Q1",
   "sensor2_note": "Misst die kurzfristig zusätzlich verfügbare OPEC-Rohölförderkapazität. Quartalswert = Mittel der drei monatlichen EIA-STEO-Werte COPS_OPEC. Ampel: grün >=5, gelb 3 bis <5, orange 1,5 bis <3, rot <1,5 Mio. Barrel/Tag.",
   "sensor3_updated": "2026-12-31T13:26:37.213792+00:00",
   "sensor3_source_date": "2026-11-01",
