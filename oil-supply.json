@@ -84,7 +84,7 @@
   "sensor1_updated": "2027-01-02T12:24:57.203600+00:00",
   "sensor1_source_date": "2027-Q1",
   "sensor1_note": "Misst, ob die weltweite Ölproduktion den weltweiten Verbrauch deckt oder ob ein Defizit bzw. Überschuss in Mio. Barrel pro Tag entsteht.",
-  "sensor2_updated": "2027-01-01T13:53:44.803029+00:00",
+  "sensor2_updated": "2027-01-02T12:34:17.117089+00:00",
   "sensor2_source_date": "2027-Q1",
   "sensor2_note": "Misst die kurzfristig zusätzlich verfügbare OPEC-Rohölförderkapazität. Quartalswert = Mittel der drei monatlichen EIA-STEO-Werte COPS_OPEC. Ampel: grün >=5, gelb 3 bis <5, orange 1,5 bis <3, rot <1,5 Mio. Barrel/Tag.",
   "sensor3_updated": "2027-01-01T13:55:22.400453+00:00",
